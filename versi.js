@@ -1490,4 +1490,286 @@ DATA.push({
 });
 /* ----- fine Vilāpa-kusumāñjali 16 ----- */
 
+/* ----- Śrīmad-Bhāgavatam 10.13.15 ----- */
+DATA.push({
+ id:'sb-10-13-15',
+ label:'Śrīmad-Bhāgavatam 10.13.15',
+ src:'Śrīmad-Bhāgavatam 10.13.15',
+ sub:'śārdūla-vikrīḍita · 19 sillabe per pāda',
+ padas:[
+  {iast:'ambhojanma-janis tad-antara-gato māyārbhakasyeśitur', dev:'अम्भोजन्मजनिस्तदन्तरगतो मायार्भकस्येशितुर्'},
+  {iast:'draṣṭuṁ mañju mahitvam anyad api tad-vatsān ito vatsapān', dev:'द्रष्टुं मञ्जु महित्वमन्यदपि तद्वत्सानितो वत्सपान् ।'},
+  {iast:'nītvānyatra kurūdvahāntaradadhāt khe ’vasthito yaḥ purā', dev:'नीत्वान्यत्र कुरूद्वहान्तरदधात् खेऽवस्थितो यः पुरा'},
+  {iast:'dṛṣṭvāghāsura-mokṣaṇaṁ prabhavataḥ prāptaḥ paraṁ vismayam', dev:'दृष्ट्वाघासुरमोक्षणं प्रभवतः प्राप्तः परं विस्मयम् ॥१५॥'}
+ ],
+ translation:'O Mahārāja Parīkṣit, Brahmā, che risiede nel sistema planetario superiore nel cielo, aveva osservato l’uccisione e la liberazione di Aghāsura compiute dal potentissimo Kṛṣṇa, e ne era rimasto stupito. Ora quello stesso Brahmā volle mostrare un po’ del proprio potere e vedere il potere di Kṛṣṇa, che era impegnato nei Suoi passatempi infantili, come se giocasse con normali pastorelli. Perciò, in assenza di Kṛṣṇa, Brahmā portò tutti i ragazzi e i vitelli in un altro luogo. Così rimase coinvolto, perché di lì a poco avrebbe visto quanto fosse potente Kṛṣṇa.',
+ translationSrc:'Resa italiana mia della traduzione inglese di Śrīmad-Bhāgavatam 10.13.15 su Vedabase (https://vedabase.io/en/library/sb/10/13/15/). Letta tramite estrazione automatica della pagina: da ricontrollare sul sito. L’inglese coincide con quello del blocco «VERSE CHECKED» di una lezione nel ca-link-finder (trascrizione 10548). Il verso non è nello Śrī Ślokāmṛta-bindu (PDF del progetto).',
+ words:[
+  {k:'ambhojanma-janiḥ',mean:'Brahmā, nato da un fiore di loto',info:'Vedabase: «Lord Brahmā, who was born from a lotus flower». Nel verso compare come ambhojanma-janis (sandhi 1).'},
+  {k:'tat-antara-gataḥ',mean:'ora coinvolto nelle faccende di Kṛṣṇa, che gustava i passatempi del pranzo con i pastorelli',info:'Vedabase: «now became entangled with the affairs of Kṛṣṇa, who was enjoying luncheon pastimes with His cowherd boys». Nel verso compare come tad-antara-gato (sandhi 2 e 3).'},
+  {k:'māyā-arbhakasya',mean:'dei ragazzi fatti dalla māyā di Kṛṣṇa',info:'Vedabase (estrazione automatica, da ricontrollare sul sito): «of the boys made by Kṛṣṇa’s māyā». Nel verso compare come māyārbhakasya (sandhi 4).'},
+  {k:'īśituḥ',mean:'del supremo controllore',info:'Vedabase: «of the supreme controller». Nel verso compare come īśitur (sandhi 5 e 6).'},
+  {k:'draṣṭum',mean:'solo per vedere',info:'Vedabase: «just to see». Nel verso compare come draṣṭuṁ (sandhi 7).'},
+  {k:'mañju',mean:'molto piacevole',info:'Vedabase: «very pleasing».'},
+  {k:'mahitvam anyat api',mean:'anche altre glorie del Signore',info:'Vedabase: «other glories of the Lord also». Nel verso compare come mahitvam anyad api (sandhi 8).'},
+  {k:'tat-vatsān',mean:'i loro vitelli',info:'Vedabase: «their calves». Nel verso compare come tad-vatsān (sandhi 9).'},
+  {k:'itaḥ',mean:'da quel luogo dove si trovavano',info:'Vedabase (estrazione automatica, da ricontrollare sul sito): «than that place where they were». Resa italiana incerta. Nel verso compare come ito (sandhi 10).'},
+  {k:'vatsa-pān',mean:'e i pastorelli che badavano ai vitelli',info:'Vedabase: «and the cowherd boys taking care of the calves».'},
+  {k:'nītvā',mean:'portandoli',info:'Vedabase: «bringing them». Nel verso compare come nītvānyatra (sandhi 11).'},
+  {k:'anyatra',mean:'in un altro luogo',info:'Vedabase: «to a different place».'},
+  {k:'kurūdvaha',mean:'O Mahārāja Parīkṣit',info:'Vedabase: «O Mahārāja Parīkṣit». Vocativo: è a lui che Śukadeva Gosvāmī si rivolge. Nel verso compare come kurūdvaha-antara… (sandhi 12 e 13).'},
+  {k:'antara-dadhāt',mean:'tenne nascosti e invisibili per un po’',info:'Vedabase: «kept hidden and invisible for some time». Così separato nei synonyms di Vedabase.'},
+  {k:'khe avasthitaḥ yaḥ',mean:'costui, Brahmā, che stava nel cielo, nei sistemi planetari superiori',info:'Vedabase: «this person Brahmā, who was situated in the higher planetary system in the sky». Nel verso compare come khe ’vasthito yaḥ (sandhi 14 e 15).'},
+  {k:'purā',mean:'in precedenza',info:'Vedabase: «formerly».'},
+  {k:'dṛṣṭvā',mean:'stava osservando',info:'Vedabase: «was observing». Nel verso compare come dṛṣṭvāghāsura… (sandhi 16).'},
+  {k:'aghāsura-mokṣaṇam',mean:'la meravigliosa uccisione e liberazione di Aghāsura dalle tribolazioni materiali',info:'Vedabase: «the wonderful killing and deliverance of Aghāsura from material tribulation». Nel verso compare come aghāsura-mokṣaṇaṁ (sandhi 17 e 18).'},
+  {k:'prabhavataḥ',mean:'dell’onnipotente Persona Suprema',info:'Vedabase: «of the all-potent Supreme Person».'},
+  {k:'prāptaḥ param vismayam',mean:'era diventato estremamente stupito',info:'Vedabase: «had become extremely astonished». Nel verso compare come prāptaḥ paraṁ vismayam (sandhi 19).'}
+ ],
+ surf:[
+  [{t:'ambhojanma-janis',e:[0]},{t:'tad-antara-gato',e:[1]},{t:'māyārbhakasyeśitur',e:[2,3]}],
+  [{t:'draṣṭuṁ',e:[4]},{t:'mañju',e:[5]},{t:'mahitvam',e:[6]},{t:'anyad',e:[6]},{t:'api',e:[6]},{t:'tad-vatsān',e:[7]},{t:'ito',e:[8]},{t:'vatsapān',e:[9]}],
+  [{t:'nītvānyatra',e:[10,11]},{t:'kurūdvahāntaradadhāt',e:[12,13]},{t:'khe',e:[14]},{t:'’vasthito',e:[14]},{t:'yaḥ',e:[14]},{t:'purā',e:[15]}],
+  [{t:'dṛṣṭvāghāsura-mokṣaṇaṁ',e:[16,17]},{t:'prabhavataḥ',e:[18]},{t:'prāptaḥ',e:[19]},{t:'paraṁ',e:[19]},{t:'vismayam',e:[19]}]
+ ],
+ sutra:{
+  42:{txt:'daśāvatāra ekātmake militvā trivikramaḥ',tr:'Un daśāvatāra seguito dal suo ekātmaka si unisce a esso e diventa trivikrama (vocale lunga).',ex:'Esempio: hari + īhā → harīhā',note:'Valgono anche viṣṇu + udayaḥ → viṣṇūdayaḥ (u + u → ū) e rādhā + āgatā → rādhāgatā (ā + ā → ā), dagli esempi del PDF.'},
+  43:{txt:'a-dvayam i-dvaye e',tr:'Quando a-dvaya (a, ā) è seguito da i-dvaya (i, ī), si uniscono e diventano e.',ex:'Esempio: yādava + indraḥ → yādavendraḥ',note:'Il militvā del sūtra 42 vale anche per i sūtra da 43 a 49 (Saṁśodhinī del PDF).'},
+  44:{txt:'u-dvaye o',tr:'Quando a-dvaya (a, ā) è seguito da u-dvaya (u, ū), si uniscono e diventano o.',ex:'Esempio: dvārakā + utsavaḥ → dvārakotsavaḥ',note:'a-dvayam è ripreso dal sūtra 43.'},
+  56:{txt:'e-obhyām asya haro viṣṇupadānte',tr:'A-rāma (a) cade quando viene dopo una e o una o che sta a fine di viṣṇupada.',ex:'Esempio: hare + atra → hare ’tra'},
+  61:{txt:'viṣṇudāso viṣṇupadānte harighoṣe ca harigadā',tr:'Un viṣṇudāsa a fine di viṣṇupada diventa harigadā; se non è a fine di viṣṇupada, lo diventa solo se segue un harighoṣa.',ex:'Esempio: bhagavat + icchā → bhagavad-icchā',note:'La sostituzione è quella più simile per luogo di pronuncia (sthāne sadṛśatamaḥ).'},
+  72:{txt:'mo viṣṇucakraṁ viṣṇujane',tr:'Ma-rāma (m) a fine di viṣṇupada diventa viṣṇucakra (ṁ) quando segue un viṣṇujana (una consonante).',ex:'Esempio: kṛṣṇam + smarati → kṛṣṇaṁ smarati. Ma: kṛṣṇam iccha (segue una vocale, la m resta).'},
+  73:{txt:'viṣṇucakrasya hariveṇur viṣṇuvarge, viṣṇupadāntasya tu vā',tr:'Il viṣṇucakra (ṁ) diventa l’hariveṇu dello stesso varga della consonante che segue, se segue un viṣṇuvarga; a fine di viṣṇupada è facoltativo.',ex:'Esempio: kṛṣṇaṁ kīrtayati → kṛṣṇaṁ kīrtayati oppure kṛṣṇaṅ kīrtayati'},
+  79:{txt:'ca-chayoḥ śa-rāmaḥ, ṭa-ṭhayoḥ ṣa-rāmaḥ, ta-thayoḥ sa-rāmaḥ',tr:'Il viṣṇusarga (ḥ) diventa ś quando segue ca o cha, ṣ quando segue ṭa o ṭha, s quando segue ta o tha.',ex:'Esempio: kṛṣṇaḥ + carati → kṛṣṇaś carati',note:'Dalla Saṁśodhinī del PDF: di solito il viṣṇusarga resta invariato davanti a ś, ṣ, s, k, kh, p, ph.'},
+  80:{txt:'ād a-rāma-gopālayor ur nityam',tr:'Un viṣṇusarga (ḥ) dopo a diventa sempre u quando segue a o un gopāla.',ex:'Esempio: kṛṣṇaḥ + gacchati → kṛṣṇo gacchati; kṛṣṇaḥ + atra → kṛṣṇo ’tra'},
+  83:{txt:'ra īśvarāt sarveśvara-gopālayoḥ',tr:'Dopo un īśvara (i, ī, u, ū, ṛ, ṝ, ḷ, ḹ, e, ai, o, au) il viṣṇusarga (ḥ) diventa r quando segue un sarveśvara (vocale) o un gopāla (consonante sonora).',ex:'Esempio: hariḥ + gacchati → harir gacchati; hareḥ + idam → harer idam'}
+ },
+ sandhi:[
+  {a:'janiḥ',b:'tat',r:'janis tat',sut:[79],note:'ḥ → s davanti a ta (79).'},
+  {a:'tat',b:'antara',r:'tad-antara',sut:[61],note:'t finale diventa d (harigadā, 61). Il sūtra parla di fine di viṣṇupada: qui tat è il primo membro del composto tat-antara-gataḥ, quindi l’applicazione è una mia lettura, da verificare.'},
+  {a:'gataḥ',b:'māyā',r:'gato māyā',sut:[80,44],note:'ḥ → u dopo a davanti a un gopāla (80): m è un hariveṇu, quindi un gopāla (sūtra 22 e 28 del PDF). Poi a + u → o (44). Il sandhi passa dal composto tad-antara-gataḥ a māyārbhakasya.'},
+  {a:'māyā',b:'arbhakasya',r:'māyārbhakasya',sut:[42],note:'ā + a → ā (42), dentro il composto.'},
+  {a:'arbhakasya',b:'īśituḥ',r:'arbhakasyeśituḥ',sut:[43],note:'a + ī → e (43).'},
+  {a:'īśituḥ',b:'draṣṭum',r:'īśitur draṣṭum',sut:[83],note:'ḥ → r dopo u (un īśvara) davanti a d (un harigadā, quindi un gopāla): sūtra 83. Il sandhi passa sopra il confine fra il pāda 1 e il pāda 2.'},
+  {a:'draṣṭum',b:'mañju',r:'draṣṭuṁ mañju',sut:[72,73],note:'m → ṁ davanti a consonante (72). Con il 73 la nasale può anche diventare quella del varga seguente (qui m, perché m appartiene al pa-varga): è facoltativo, e nel verso c’è ṁ.'},
+  {a:'anyat',b:'api',r:'anyad api',sut:[61],note:'t finale diventa d (61: viṣṇudāsa a fine di viṣṇupada). Davanti a vocale, la m di mahitvam non cambia (72 vale solo davanti a una consonante): mahitvam anyad.'},
+  {a:'tat',b:'vatsān',r:'tad-vatsān',sut:[61],note:'t finale diventa d. Il sūtra 61 parla di fine di viṣṇupada, oppure di un harighoṣa che segue: v è un harimitra, non un harighoṣa, e tat è il primo membro di un composto. L’applicazione è quindi una mia lettura, da verificare.'},
+  {a:'itaḥ',b:'vatsapān',r:'ito vatsapān',sut:[80,44],note:'ḥ → u dopo a davanti a v (un harimitra, quindi un gopāla: sūtra 24 e 28 del PDF); poi a + u → o (44).'},
+  {a:'nītvā',b:'anyatra',r:'nītvānyatra',sut:[42],note:'ā + a → ā (42).'},
+  {a:'kuru',b:'udvaha',r:'kurūdvaha',sut:[42],note:'u + u → ū (42). Che kurūdvaha sia kuru + udvaha è una mia lettura [mia conoscenza generale, da verificare]: Vedabase lo dà come una sola parola.'},
+  {a:'kurūdvaha',b:'antara',r:'kurūdvahāntara',sut:[42],note:'a + a → ā (42). Vedabase separa antara-dadhāt; qui antara si unisce alla parola precedente.'},
+  {a:'khe',b:'avasthitaḥ',r:'khe ’vasthitaḥ',sut:[56],note:'la a di avasthitaḥ cade dopo e a fine di viṣṇupada (56) e si scrive ’.'},
+  {a:'avasthitaḥ',b:'yaḥ',r:'avasthito yaḥ',sut:[80,44],note:'ḥ → u dopo a davanti a y (un harimitra, quindi un gopāla: 24 e 28); poi a + u → o (44).'},
+  {a:'dṛṣṭvā',b:'aghāsura',r:'dṛṣṭvāghāsura',sut:[42],note:'ā + a → ā (42).'},
+  {a:'agha',b:'asura',r:'aghāsura',sut:[42],note:'a + a → ā (42), dentro il nome Aghāsura. Che sia agha + asura è una mia lettura [mia conoscenza generale, da verificare].'},
+  {a:'mokṣaṇam',b:'prabhavataḥ',r:'mokṣaṇaṁ prabhavataḥ',sut:[72,73],note:'m → ṁ davanti a consonante (72). Con il 73 la nasale può anche diventare m (nasale del pa-varga, perché p appartiene al pa-varga): è facoltativo, e nel verso c’è ṁ.'},
+  {a:'param',b:'vismayam',r:'paraṁ vismayam',sut:[72],note:'m → ṁ davanti a consonante (72). Il 73 non si applica: v è un harimitra, non un viṣṇuvarga.'}
+ ],
+ seg:[
+  [{t:'ambhojanma-jani'},{t:'s',s:[1]},{t:' ta'},{t:'d',s:[2]},{t:'-antara-gat'},{t:'o',s:[3]},{t:' māy'},{t:'ā',s:[4]},{t:'rbhakasy'},{t:'e',s:[5]},{t:'śitu'},{t:'r',s:[6]}],
+  [{t:'draṣṭu'},{t:'ṁ',s:[7]},{t:' mañju mahitvam anya'},{t:'d',s:[8]},{t:' api ta'},{t:'d',s:[9]},{t:'-vatsān it'},{t:'o',s:[10]},{t:' vatsapān'}],
+  [{t:'nītv'},{t:'ā',s:[11]},{t:'nyatra kur'},{t:'ū',s:[12]},{t:'dvah'},{t:'ā',s:[13]},{t:'ntaradadhāt khe '},{t:'’',s:[14]},{t:'vasthit'},{t:'o',s:[15]},{t:' yaḥ purā'}],
+  [{t:'dṛṣṭv'},{t:'ā',s:[16]},{t:'gh'},{t:'ā',s:[17]},{t:'sura-mokṣaṇa'},{t:'ṁ',s:[18]},{t:' prabhavataḥ prāptaḥ para'},{t:'ṁ',s:[19]},{t:' vismayam'}]
+ ],
+ metrica:{
+  name:'Śārdūla-vikrīḍita',
+  syl:19,
+  gana:'ma · sa · ja · sa · ta · ta · ga',
+  yati:'dopo la 12ª sillaba',
+  yatiNote:'Nei pāda 1, 3 e 4 cade a fine parola (gato, dadhāt, prabhavataḥ); nel pāda 2 cade dopo tad-, a fine di un membro del composto tad-vatsān',
+  lakshana:'sūryāśvair yadi masajasatatagāḥ śārdūlavikrīḍitam',
+  scan:['GGGLLGLGLLLGGGLGGLG','GGGLLGLGLLLGGGLGGLG','GGGLLGLGLLLGGGLGGLG','GGGLLGLGLLLGGGLGGLG'],
+  note:'Tutti e quattro i pāda seguono lo stesso schema ma-sa-ja-sa-ta-ta-ga (GGG LLG LGL LLG GGL GGL G). Una vocale breve prima di un nesso di consonanti si conta lunga (per esempio am di ambhojanma, tad di tad-antara). La m finale di una parola si conta unita alla vocale seguente (mahitvam anyad). L’ultima sillaba dei pāda 1 e 4 (tur, yam) è breve ma a fine pāda si conta lunga. Il nome del metro lo ricavo dallo schema [mia conoscenza generale, da verificare].'
+ },
+ context:[
+  {v:true,t:'Dove si trova: Śrīmad-Bhāgavatam, Decimo Canto, capitolo 13, intitolato su Vedabase «The Stealing of the Boys and Calves by Brahmā» (Brahmā ruba i ragazzi e i vitelli). Il capitolo si apre con «śrī-śuka uvāca» (10.13.1): parla Śukadeva Gosvāmī.'},
+  {v:true,t:'Chi parla e a chi: la pagina del verso non ha una riga uvāca propria. Il verso è un vocativo, kurūdvaha, «O Mahārāja Parīkṣit» (synonyms e traduzione di Vedabase): è Śukadeva Gosvāmī che racconta a Parīkṣit.'},
+  {v:true,t:'Che cosa precede: nel verso 14 Kṛṣṇa dice ai pastorelli: «Lasciate che vada a cercare i vitelli. Non disturbate il vostro godimento». Con yogurt e riso in mano esce subito a cercare i vitelli dei Suoi amici e, per far loro piacere, cerca fra tutte le montagne, le grotte, i cespugli e i passaggi stretti (traduzione di Vedabase).'},
+  {v:true,t:'Il momento, dal verso e dai synonyms di Vedabase: Brahmā aveva visto Kṛṣṇa uccidere e liberare Aghāsura, e rimase stupito; ora, mentre Kṛṣṇa è impegnato nei passatempi del pranzo con i pastorelli, Brahmā porta via i ragazzi e i vitelli per vedere il Suo potere.'},
+  {v:true,t:'Che cosa segue: nel verso 16 Kṛṣṇa, non trovando i vitelli, torna sulla riva del fiume, ma lì non vede più nemmeno i pastorelli; comincia allora a cercare sia i vitelli sia i ragazzi, come se non capisse che cosa fosse successo (traduzione di Vedabase).'},
+  {v:true,t:'Una lezione nel ca-link-finder (trascrizione automatica 10548, non verificata) cita questo verso prima della «Brahma-stuti», le preghiere recitate da Brahmā dopo che era stato disorientato dalla potenza di Kṛṣṇa, e lo presenta come la spiegazione della posizione di Brahmā e di come è stato disorientato.'}
+ ],
+ note:'Il testo del verso (IAST) e la traduzione inglese coincidono con quelli del blocco «VERSE CHECKED» della lezione 10548 nel ca-link-finder. La devanāgarī è quella di Vedabase, con il visarga ः al posto dei due punti e dṛ scritto in forma normale (Vedabase ha un segno di unione invisibile). Nella devanāgarī di Vedabase la prima riga finisce con «ईशितु-» e la र् passa alla riga dopo: qui ho messo la र् alla fine del pāda 1, come nell’IAST (īśitur / draṣṭuṁ). Punti da ricontrollare sul sito: i synonyms māyā-arbhakasya e itaḥ, che l’estrazione automatica ha riportato in forma incerta. Davanti a kh (khe) il t finale di antaradadhāt resta t: il sūtra 61, letto alla lettera, vorrebbe d (un viṣṇudāsa a fine di viṣṇupada diventa harigadā); non ho trovato nel PDF (vol. 1) la regola che spiega perché qui resta t, quindi non l’ho inserito fra i sandhi. Davanti a p il viṣṇusarga resta invariato (yaḥ purā, prabhavataḥ prāptaḥ, prāptaḥ paraṁ): la Saṁśodhinī del sūtra 79 dice che di solito resta davanti a ś, ṣ, s, k, kh, p, ph. La divisione in quattro pāda segue le quattro righe di Vedabase.',
+ sources:[
+  'Testo del verso (IAST), devanāgarī, parola per parola (synonyms), traduzione inglese e titolo del capitolo: Vedabase, https://vedabase.io/en/library/sb/10/13/15/. Letto tramite estrazione automatica della pagina, a pezzi: da ricontrollare sul sito.',
+  'Contesto, versi 1, 14 e 16 e titolo del capitolo: Vedabase, https://vedabase.io/en/library/sb/10/13/1/, /14/ e /16/ (traduzioni inglesi). Letto tramite estrazione automatica: da ricontrollare sul sito.',
+  'ca-link-finder (repo gurudas-sda/ca-link-finder), trascrizione inglese 10548 (trascrizione automatica, non verificata): blocco «VERSE CHECKED» con IAST e traduzione inglese del verso, e contesto della Brahma-stuti.',
+  'Ricerca nello Śrī Ślokāmṛta-bindu (PDF del progetto): il verso non compare.',
+  'Sūtra 22, 24, 28, 42, 43, 44, 56, 61, 72, 73, 79, 80 e 83: Hari-nāmāmṛta-vyākaraṇam di Jīva Gosvāmī, vol. 1 (PDF del progetto).',
+  'Parola per parola in italiano (resa dei synonyms), caso, composti, scansione, gaṇa, lakṣaṇa e nome del metro: conoscenza generale, da verificare.'
+ ]
+});
+/* ----- fine Śrīmad-Bhāgavatam 10.13.15 ----- */
+/* ----- Śrīmad-Bhāgavatam 10.14.37 ----- */
+DATA.push({
+ id:'sb-10-14-37',
+ label:'Śrīmad-Bhāgavatam 10.14.37',
+ src:'Śrīmad-Bhāgavatam 10.14.37',
+ sub:'anuṣṭubh (śloka) · 8 sillabe per pāda',
+ padas:[
+  {iast:'prapañcaṁ niṣprapañco ’pi', dev:'प्रपञ्चं निष्प्रपञ्चोऽपि'},
+  {iast:'viḍambayasi bhū-tale', dev:'विडम्बयसि भूतले ।'},
+  {iast:'prapanna-janatānanda-', dev:'प्रपन्नजनतानन्द'},
+  {iast:'sandohaṁ prathituṁ prabho', dev:'सन्दोहं प्रथितुं प्रभो ॥३७॥'}
+ ],
+ translation:'Mio caro maestro, sebbene Tu non abbia nulla a che fare con l’esistenza materiale, vieni su questa terra e imiti la vita materiale solo per espandere la varietà del godimento estatico dei Tuoi devoti arresi.',
+ translationSrc:'Resa italiana mia della traduzione inglese di Śrīmad-Bhāgavatam 10.14.37 su Vedabase (https://vedabase.io/en/library/sb/10/14/37/). Letta tramite estrazione automatica della pagina: da ricontrollare sul sito. L’inglese coincide con quello del blocco «VERSE CHECKED» di una lezione nel ca-link-finder (trascrizione 2555). Il verso non è nello Śrī Ślokāmṛta-bindu (PDF del progetto).',
+ words:[
+  {k:'prapañcam',mean:'ciò che è materiale',info:'Vedabase: «that which is material». Nel verso compare come prapañcaṁ (sandhi 1).'},
+  {k:'niṣprapañcaḥ',mean:'completamente trascendente all’esistenza materiale',info:'Vedabase: «completely transcendental to material existence». Nel verso compare come niṣprapañco (sandhi 2).'},
+  {k:'api',mean:'sebbene',info:'Vedabase: «although». Nel verso compare come ’pi (sandhi 2).'},
+  {k:'viḍambayasi',mean:'Tu imiti',info:'Vedabase: «You imitate».'},
+  {k:'bhū-tale',mean:'sulla superficie della terra',info:'Vedabase: «on the surface of the earth».'},
+  {k:'prapanna',mean:'che si sono arresi',info:'Vedabase: «who are surrendered».'},
+  {k:'janatā',mean:'di persone',info:'Vedabase: «of people». Nel verso compare come janatānanda- (sandhi 3).'},
+  {k:'ānanda-sandoham',mean:'la grande varietà di diversi tipi di estasi',info:'Vedabase: «the great variety of different kinds of ecstasies». Nel verso compare come sandohaṁ (sandhi 4).'},
+  {k:'prathitum',mean:'per diffondere',info:'Vedabase: «in order to spread». Nel verso compare come prathituṁ (sandhi 5).'},
+  {k:'prabho',mean:'O maestro',info:'Vedabase: «O master». Vocativo: è rivolto a Kṛṣṇa.'}
+ ],
+ surf:[
+  [{t:'prapañcaṁ',e:[0]},{t:'niṣprapañco',e:[1]},{t:'’pi',e:[2]}],
+  [{t:'viḍambayasi',e:[3]},{t:'bhū-tale',e:[4]}],
+  [{t:'prapanna-',e:[5]},{t:'janatānanda-',e:[6,7]}],
+  [{t:'sandohaṁ',e:[7]},{t:'prathituṁ',e:[8]},{t:'prabho',e:[9]}]
+ ],
+ sutra:{
+  42:{txt:'daśāvatāra ekātmake militvā trivikramaḥ',tr:'Un daśāvatāra seguito dal suo ekātmaka si unisce a esso e diventa trivikrama (vocale lunga).',ex:'Esempio: hari + īhā → harīhā',note:'Valgono anche viṣṇu + udayaḥ → viṣṇūdayaḥ (u + u → ū) e rādhā + āgatā → rādhāgatā (ā + ā → ā), dagli esempi del PDF.'},
+  44:{txt:'u-dvaye o',tr:'Quando a-dvaya (a, ā) è seguito da u-dvaya (u, ū), si uniscono e diventano o.',ex:'Esempio: dvārakā + utsavaḥ → dvārakotsavaḥ',note:'a-dvayam è ripreso dal sūtra 43.'},
+  56:{txt:'e-obhyām asya haro viṣṇupadānte',tr:'A-rāma (a) cade quando viene dopo una e o una o che sta a fine di viṣṇupada.',ex:'Esempio: hare + atra → hare ’tra'},
+  72:{txt:'mo viṣṇucakraṁ viṣṇujane',tr:'Ma-rāma (m) a fine di viṣṇupada diventa viṣṇucakra (ṁ) quando segue un viṣṇujana (una consonante).',ex:'Esempio: kṛṣṇam + smarati → kṛṣṇaṁ smarati. Ma: kṛṣṇam iccha (segue una vocale, la m resta).'},
+  73:{txt:'viṣṇucakrasya hariveṇur viṣṇuvarge, viṣṇupadāntasya tu vā',tr:'Il viṣṇucakra (ṁ) diventa l’hariveṇu dello stesso varga della consonante che segue, se segue un viṣṇuvarga; a fine di viṣṇupada è facoltativo.',ex:'Esempio: kṛṣṇaṁ kīrtayati → kṛṣṇaṁ kīrtayati oppure kṛṣṇaṅ kīrtayati'},
+  80:{txt:'ād a-rāma-gopālayor ur nityam',tr:'Un viṣṇusarga (ḥ) dopo a diventa sempre u quando segue a o un gopāla.',ex:'Esempio: kṛṣṇaḥ + gacchati → kṛṣṇo gacchati; kṛṣṇaḥ + atra → kṛṣṇo ’tra'}
+ },
+ sandhi:[
+  {a:'prapañcam',b:'niṣprapañcaḥ',r:'prapañcaṁ niṣprapañcaḥ',sut:[72,73],note:'m → ṁ davanti a consonante (72). Con il 73 la nasale può anche diventare quella del varga seguente (qui n, perché n appartiene al ta-varga): è facoltativo, e nel verso c’è ṁ.'},
+  {a:'niṣprapañcaḥ',b:'api',r:'niṣprapañco ’pi',sut:[80,44,56],note:'ḥ → u dopo a davanti a a (80); a + u → o (44); poi la a di api cade dopo o a fine di viṣṇupada (56) e si scrive ’. È la stessa catena di kṛṣṇaḥ + atra → kṛṣṇo ’tra del PDF.'},
+  {a:'janatā',b:'ānanda',r:'janatānanda',sut:[42],note:'ā + ā → ā (42). Vedabase separa janatā e ānanda-sandoham nei synonyms.'},
+  {a:'sandoham',b:'prathitum',r:'sandohaṁ prathitum',sut:[72,73],note:'m → ṁ davanti a consonante (72). Con il 73 la nasale può anche diventare m (nasale del pa-varga): è facoltativo, e nel verso c’è ṁ.'},
+  {a:'prathitum',b:'prabho',r:'prathituṁ prabho',sut:[72,73],note:'m → ṁ davanti a consonante (72); con il 73 sarebbe possibile anche m (facoltativo). Nel verso c’è ṁ.'}
+ ],
+ seg:[
+  [{t:'prapañca'},{t:'ṁ',s:[1]},{t:' niṣprapañc'},{t:'o',s:[2]},{t:' '},{t:'’',s:[2]},{t:'pi'}],
+  [{t:'viḍambayasi bhū-tale'}],
+  [{t:'prapanna-janat'},{t:'ā',s:[3]},{t:'nanda-'}],
+  [{t:'sandoha'},{t:'ṁ',s:[4]},{t:' prathitu'},{t:'ṁ',s:[5]},{t:' prabho'}]
+ ],
+ metrica:{
+  name:'Anuṣṭubh (śloka)',
+  syl:8,
+  gana:'nessuno schema fisso di gaṇa: nel pāda di 8 sillabe contano soprattutto la 5ª, la 6ª e la 7ª',
+  yati:'nessuna pausa fissa',
+  yatiNote:'Non ho dati affidabili su una cesura fissa nell’anuṣṭubh',
+  lakshana:'śloke ṣaṣṭhaṁ guru jñeyaṁ sarvatra laghu pañcamam / dvi-catuḥ-pādayor hrasvaṁ saptamaṁ dīrghamanyayoḥ',
+  sylNote:'contate da me sul testo: 4 × 8 = 32',
+  scan:['LGGGLGGG','LGLLLGLG','LGLLLGGG','GGGLLGLG'],
+  note:'Secondo il lakṣaṇa citato: 5ª sillaba breve, 6ª lunga, 7ª lunga nei pāda 1 e 3 e breve nei pāda 2 e 4. Tutti e quattro i pāda lo rispettano. Una vocale breve prima di un nesso di consonanti si conta lunga (per esempio pañ di prapañcaṁ, niṣ di niṣprapañco). Le vocali e e o sono sempre lunghe (co, le, bho). L’ultima sillaba dei pāda 1 e 3 (pi, da) è breve ma a fine pāda si conta lunga [mia conoscenza generale, da verificare].'
+ },
+ context:[
+  {v:true,t:'Dove si trova: Śrīmad-Bhāgavatam, Decimo Canto, capitolo 14, intitolato su Vedabase «Brahmā’s Prayers to Lord Kṛṣṇa» (Le preghiere di Brahmā al Signore Kṛṣṇa).'},
+  {v:true,t:'Chi parla: la pagina del verso non ha una riga uvāca propria. Il capitolo si apre con «Lord Brahmā said» (10.14.1): «O mio Signore, Tu sei l’unico Signore adorabile, la Persona Suprema, e perciò Ti offro i miei umili omaggi e le mie preghiere solo per compiacerTi» (traduzione di Vedabase). Il verso si rivolge a Kṛṣṇa (prabho, «O maestro»).'},
+  {v:true,t:'Che cosa precede: nel verso 36 Brahmā dice: «Mio caro Signore Kṛṣṇa, finché le persone non diventano Tuoi devoti, i loro attaccamenti e desideri materiali restano ladri, le loro case restano prigioni e il loro affetto per i familiari resta una catena ai piedi» (traduzione di Vedabase).'},
+  {v:true,t:'Che cosa segue: il verso 38 (aggiunto qui) e il 39, in cui Brahmā chiede umilmente il permesso di andare («Tu sei colui che conosce e vede tutto») e offre a Kṛṣṇa questo universo, pur essendo Kṛṣṇa il Signore di tutti gli universi (traduzione di Vedabase).'},
+  {v:false,t:'Il momento: Brahmā prega Kṛṣṇa dopo avere rubato i ragazzi e i vitelli (capitolo 13). È una mia lettura dei titoli dei due capitoli; una lezione nel ca-link-finder (trascrizione automatica 10548, non verificata) chiama queste preghiere «Brahma-stuti», recitate dopo che Brahmā era stato disorientato dalla potenza di Kṛṣṇa.'}
+ ],
+ note:'Il testo del verso (IAST) e la traduzione inglese coincidono con quelli del blocco «VERSE CHECKED» della lezione 2555 nel ca-link-finder. La devanāgarī è quella di Vedabase, con il visarga ः al posto dei due punti. Vedabase la stampa su due righe: qui l’ho divisa in quattro pāda secondo l’IAST; il pāda 3 finisce con un composto che continua nel pāda 4 (prapanna-janatānanda-sandoham). Punti da ricontrollare sul sito: i synonyms li ha riportati l’estrazione automatica, a pezzi. Vedabase dà dieci voci per il verso (prapanna e janatā separati).',
+ sources:[
+  'Testo del verso (IAST), devanāgarī, parola per parola (synonyms) e traduzione inglese: Vedabase, https://vedabase.io/en/library/sb/10/14/37/. Letto tramite estrazione automatica della pagina, a pezzi: da ricontrollare sul sito.',
+  'Contesto, versi 1, 36 e 39 e titolo del capitolo: Vedabase, https://vedabase.io/en/library/sb/10/14/1/, /36/ e /39/ (traduzioni inglesi). Letto tramite estrazione automatica: da ricontrollare sul sito.',
+  'ca-link-finder (repo gurudas-sda/ca-link-finder), trascrizione inglese 2555 (trascrizione automatica, non verificata): blocco «VERSE CHECKED» con IAST e traduzione inglese del verso. Il contesto del momento viene dalla trascrizione 10548.',
+  'Ricerca nello Śrī Ślokāmṛta-bindu (PDF del progetto): il verso non compare.',
+  'Sūtra 42, 44, 56, 72, 73 e 80: Hari-nāmāmṛta-vyākaraṇam di Jīva Gosvāmī, vol. 1 (PDF del progetto).',
+  'Parola per parola in italiano (resa dei synonyms), caso, composti, scansione, nome del metro e lakṣaṇa: conoscenza generale, da verificare.'
+ ]
+});
+/* ----- fine Śrīmad-Bhāgavatam 10.14.37 ----- */
+/* ----- Śrīmad-Bhāgavatam 10.14.38 ----- */
+DATA.push({
+ id:'sb-10-14-38',
+ label:'Śrīmad-Bhāgavatam 10.14.38',
+ src:'Śrīmad-Bhāgavatam 10.14.38',
+ sub:'anuṣṭubh (śloka) · 8 sillabe per pāda',
+ padas:[
+  {iast:'jānanta eva jānantu', dev:'जानन्त एव जानन्तु'},
+  {iast:'kiṁ bahūktyā na me prabho', dev:'किं बहूक्त्या न मे प्रभो ।'},
+  {iast:'manaso vapuṣo vāco', dev:'मनसो वपुषो वाचो'},
+  {iast:'vaibhavaṁ tava go-caraḥ', dev:'वैभवं तव गोचरः ॥३८॥'}
+ ],
+ translation:'Ci sono persone che dicono: «Io so tutto di Kṛṣṇa». Pensino pure così. Quanto a me, non desidero parlarne molto. O mio Signore, lasciami dire solo questo: quanto alle Tue opulenze, sono tutte oltre la portata della mia mente, del mio corpo e delle mie parole.',
+ translationSrc:'Resa italiana mia della traduzione inglese di Śrīmad-Bhāgavatam 10.14.38 su Vedabase (https://vedabase.io/en/library/sb/10/14/38/). Letta tramite estrazione automatica della pagina: da ricontrollare sul sito. L’inglese coincide con quello del blocco «VERSE CHECKED» di una lezione nel ca-link-finder (trascrizione 224). Il verso non è nello Śrī Ślokāmṛta-bindu (PDF del progetto).',
+ words:[
+  {k:'jānantaḥ',mean:'persone che pensano di conoscere la Tua potenza illimitata',info:'Vedabase: «persons who think they are aware of Your unlimited potency». Nel verso compare come jānanta (sandhi 1).'},
+  {k:'eva',mean:'certamente',info:'Vedabase: «certainly». Indeclinabile.'},
+  {k:'jānantu',mean:'che pensino pure così',info:'Vedabase: «let them think like that».'},
+  {k:'kim',mean:'a che serve',info:'Vedabase: «what is the use». Nel verso compare come kiṁ (sandhi 2).'},
+  {k:'bahu-uktyā',mean:'con molte parole',info:'Vedabase: «with many words». Nel verso compare come bahūktyā (sandhi 3).'},
+  {k:'na',mean:'non',info:'Vedabase: «not».'},
+  {k:'me',mean:'mio, per me',info:'Vedabase: «my».'},
+  {k:'prabho',mean:'O Signore',info:'Vedabase: «O Lord». Vocativo: è rivolto a Kṛṣṇa.'},
+  {k:'manasaḥ',mean:'della mente',info:'Vedabase: «of the mind». Nel verso compare come manaso (sandhi 4).'},
+  {k:'vapuṣaḥ',mean:'del corpo',info:'Vedabase: «of the body». Nel verso compare come vapuṣo (sandhi 5).'},
+  {k:'vācaḥ',mean:'delle parole',info:'Vedabase: «of the words». Nel verso compare come vāco (sandhi 6).'},
+  {k:'vaibhavam',mean:'opulenze',info:'Vedabase: «opulences». Nel verso compare come vaibhavaṁ (sandhi 7).'},
+  {k:'tava',mean:'Tuo, Tue',info:'Vedabase: «Your».'},
+  {k:'go-caraḥ',mean:'entro la portata',info:'Vedabase: «within the range».'}
+ ],
+ surf:[
+  [{t:'jānanta',e:[0]},{t:'eva',e:[1]},{t:'jānantu',e:[2]}],
+  [{t:'kiṁ',e:[3]},{t:'bahūktyā',e:[4]},{t:'na',e:[5]},{t:'me',e:[6]},{t:'prabho',e:[7]}],
+  [{t:'manaso',e:[8]},{t:'vapuṣo',e:[9]},{t:'vāco',e:[10]}],
+  [{t:'vaibhavaṁ',e:[11]},{t:'tava',e:[12]},{t:'go-caraḥ',e:[13]}]
+ ],
+ sutra:{
+  42:{txt:'daśāvatāra ekātmake militvā trivikramaḥ',tr:'Un daśāvatāra seguito dal suo ekātmaka si unisce a esso e diventa trivikrama (vocale lunga).',ex:'Esempio: hari + īhā → harīhā',note:'Valgono anche viṣṇu + udayaḥ → viṣṇūdayaḥ (u + u → ū) e rādhā + āgatā → rādhāgatā (ā + ā → ā), dagli esempi del PDF.'},
+  44:{txt:'u-dvaye o',tr:'Quando a-dvaya (a, ā) è seguito da u-dvaya (u, ū), si uniscono e diventano o.',ex:'Esempio: dvārakā + utsavaḥ → dvārakotsavaḥ',note:'a-dvayam è ripreso dal sūtra 43.'},
+  72:{txt:'mo viṣṇucakraṁ viṣṇujane',tr:'Ma-rāma (m) a fine di viṣṇupada diventa viṣṇucakra (ṁ) quando segue un viṣṇujana (una consonante).',ex:'Esempio: kṛṣṇam + smarati → kṛṣṇaṁ smarati. Ma: kṛṣṇam iccha (segue una vocale, la m resta).'},
+  73:{txt:'viṣṇucakrasya hariveṇur viṣṇuvarge, viṣṇupadāntasya tu vā',tr:'Il viṣṇucakra (ṁ) diventa l’hariveṇu dello stesso varga della consonante che segue, se segue un viṣṇuvarga; a fine di viṣṇupada è facoltativo.',ex:'Esempio: kṛṣṇaṁ kīrtayati → kṛṣṇaṁ kīrtayati oppure kṛṣṇaṅ kīrtayati'},
+  80:{txt:'ād a-rāma-gopālayor ur nityam',tr:'Un viṣṇusarga (ḥ) dopo a diventa sempre u quando segue a o un gopāla.',ex:'Esempio: kṛṣṇaḥ + gacchati → kṛṣṇo gacchati; kṛṣṇaḥ + atra → kṛṣṇo ’tra'},
+  81:{txt:'a-dvaya-bho-bhago-aghobhyo lopyaḥ [sarveśvara-gopālayoḥ], sarveśvare tu yaś ca, na ca lope sandhiḥ',tr:'Un viṣṇusarga (ḥ) dopo a-dvaya (a, ā), o dopo bho, bhago, agho, viene cancellato quando segue un sarveśvara (vocale) o un gopāla; davanti a un sarveśvara può anche diventare y. Dopo la cancellazione non c’è altro sandhi.',ex:'Esempio: kṛṣṇaḥ + iha → kṛṣṇa iha oppure kṛṣṇay iha',note:'Dopo a, davanti a un gopāla vale invece il sūtra 80 (kṛṣṇaḥ + gacchati → kṛṣṇo gacchati).'}
+ },
+ sandhi:[
+  {a:'jānantaḥ',b:'eva',r:'jānanta eva',sut:[81],note:'ḥ dopo a, davanti a una vocale diversa da a (qui e), viene cancellato (81). Il sūtra 80 non si applica: riguarda solo a o un gopāla che segue. Il sūtra permette anche jānantay eva (ya-rāma); nel verso c’è la forma senza ḥ.'},
+  {a:'kim',b:'bahu',r:'kiṁ bahu',sut:[72,73],note:'m → ṁ davanti a consonante (72). Con il 73 la nasale può anche diventare m (nasale del pa-varga, perché b appartiene al pa-varga): è facoltativo, e nel verso c’è ṁ.'},
+  {a:'bahu',b:'uktyā',r:'bahūktyā',sut:[42],note:'u + u → ū (42), dentro il composto bahu-uktyā.'},
+  {a:'manasaḥ',b:'vapuṣaḥ',r:'manaso vapuṣaḥ',sut:[80,44],note:'ḥ → u dopo a davanti a v (un harimitra, quindi un gopāla: sūtra 24 e 28 del PDF); poi a + u → o (44).'},
+  {a:'vapuṣaḥ',b:'vācaḥ',r:'vapuṣo vācaḥ',sut:[80,44],note:'ḥ → u dopo a davanti a v (un gopāla); poi a + u → o (44).'},
+  {a:'vācaḥ',b:'vaibhavam',r:'vāco vaibhavam',sut:[80,44],note:'ḥ → u dopo a davanti a v (un gopāla); poi a + u → o (44). Il sandhi passa sopra il confine fra il pāda 3 e il pāda 4.'},
+  {a:'vaibhavam',b:'tava',r:'vaibhavaṁ tava',sut:[72,73],note:'m → ṁ davanti a consonante (72). Con il 73 la nasale può anche diventare n (nasale del ta-varga, perché t appartiene al ta-varga): è facoltativo, e nel verso c’è ṁ.'}
+ ],
+ seg:[
+  [{t:'jānant'},{t:'a',s:[1]},{t:' eva jānantu'}],
+  [{t:'ki'},{t:'ṁ',s:[2]},{t:' bah'},{t:'ū',s:[3]},{t:'ktyā na me prabho'}],
+  [{t:'manas'},{t:'o',s:[4]},{t:' vapuṣ'},{t:'o',s:[5]},{t:' vāc'},{t:'o',s:[6]}],
+  [{t:'vaibhava'},{t:'ṁ',s:[7]},{t:' tava go-caraḥ'}]
+ ],
+ metrica:{
+  name:'Anuṣṭubh (śloka)',
+  syl:8,
+  gana:'nessuno schema fisso di gaṇa: nel pāda di 8 sillabe contano soprattutto la 5ª, la 6ª e la 7ª',
+  yati:'nessuna pausa fissa',
+  yatiNote:'Non ho dati affidabili su una cesura fissa nell’anuṣṭubh',
+  lakshana:'śloke ṣaṣṭhaṁ guru jñeyaṁ sarvatra laghu pañcamam / dvi-catuḥ-pādayor hrasvaṁ saptamaṁ dīrghamanyayoḥ',
+  sylNote:'contate da me sul testo: 4 × 8 = 32',
+  scan:['GGLGLGGG','GLGGLGLG','LLGLLGGG','GLGLLGLG'],
+  note:'Secondo il lakṣaṇa citato: 5ª sillaba breve, 6ª lunga, 7ª lunga nei pāda 1 e 3 e breve nei pāda 2 e 4. Tutti e quattro i pāda lo rispettano. Una vocale breve prima di un nesso di consonanti si conta lunga (per esempio nan di jānanta, hūk di bahūktyā). Le vocali e e o sono sempre lunghe (eva, me, bho, so, ṣo, co, go). La m finale di kiṁ e vaibhavaṁ si conta con la sillaba che la porta. L’ultima sillaba del pāda 1 (tu) è breve ma a fine pāda si conta lunga [mia conoscenza generale, da verificare].'
+ },
+ context:[
+  {v:true,t:'Dove si trova: Śrīmad-Bhāgavatam, Decimo Canto, capitolo 14, intitolato su Vedabase «Brahmā’s Prayers to Lord Kṛṣṇa» (Le preghiere di Brahmā al Signore Kṛṣṇa).'},
+  {v:true,t:'Chi parla: la pagina del verso non ha una riga uvāca propria. Il capitolo si apre con «Lord Brahmā said» (10.14.1), quindi sono parole di Brahmā rivolte a Kṛṣṇa (prabho, «O Signore»).'},
+  {v:true,t:'Che cosa precede: nel verso 37 Brahmā dice a Kṛṣṇa che, pur non avendo nulla a che fare con l’esistenza materiale, viene su questa terra e imita la vita materiale per espandere la varietà del godimento estatico dei Suoi devoti arresi (traduzione di Vedabase).'},
+  {v:true,t:'Che cosa segue: nel verso 39 Brahmā chiede umilmente il permesso di andare e offre a Kṛṣṇa questo universo, pur essendo Kṛṣṇa il Signore di tutti gli universi (traduzione di Vedabase).'},
+  {v:true,t:'Nel purport di Vedabase c’è solo un rimando: la traduzione di questo verso è quotata dal Caitanya-caritāmṛta, Madhya-līlā, capitolo 21, testo 27, nella traduzione di Śrīla Prabhupāda.'},
+  {v:false,t:'Il momento: come per il verso 37, sono preghiere di Brahmā dopo il furto dei ragazzi e dei vitelli (capitolo 13). È una mia lettura dei titoli dei due capitoli, sostenuta da una lezione nel ca-link-finder (trascrizione automatica 10548, non verificata) che chiama queste preghiere «Brahma-stuti».'}
+ ],
+ note:'Il testo del verso (IAST) e la traduzione inglese coincidono con quelli del blocco «VERSE CHECKED» della lezione 224 nel ca-link-finder. La devanāgarī è quella di Vedabase, con il visarga ः al posto dei due punti (गोचरः). Vedabase la stampa su due righe: qui l’ho divisa in quattro pāda secondo l’IAST. Punti da ricontrollare sul sito: i synonyms li ha riportati l’estrazione automatica, a pezzi (14 voci); la voce jānantaḥ nei synonyms ha il visarga, mentre nel verso compare jānanta (sandhi 1).',
+ sources:[
+  'Testo del verso (IAST), devanāgarī, parola per parola (synonyms), traduzione inglese e purport: Vedabase, https://vedabase.io/en/library/sb/10/14/38/. Letto tramite estrazione automatica della pagina, a pezzi: da ricontrollare sul sito.',
+  'Contesto, versi 1, 37 e 39 e titolo del capitolo: Vedabase, https://vedabase.io/en/library/sb/10/14/1/, /37/ e /39/ (traduzioni inglesi). Letto tramite estrazione automatica: da ricontrollare sul sito.',
+  'ca-link-finder (repo gurudas-sda/ca-link-finder), trascrizione inglese 224 (trascrizione automatica, non verificata): blocco «VERSE CHECKED» con IAST e traduzione inglese del verso. Il contesto del momento viene dalla trascrizione 10548.',
+  'Ricerca nello Śrī Ślokāmṛta-bindu (PDF del progetto): il verso non compare.',
+  'Sūtra 24, 28, 42, 44, 72, 73, 80 e 81: Hari-nāmāmṛta-vyākaraṇam di Jīva Gosvāmī, vol. 1 (PDF del progetto).',
+  'Parola per parola in italiano (resa dei synonyms), caso, composti, scansione, nome del metro e lakṣaṇa: conoscenza generale, da verificare.'
+ ]
+});
+/* ----- fine Śrīmad-Bhāgavatam 10.14.38 ----- */
+
 /* ===== FINE RACCOLTA ===== */
