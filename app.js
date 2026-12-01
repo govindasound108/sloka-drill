@@ -10,7 +10,7 @@ var nf=function(s){return s.normalize('NFC')};
    Per aggiungere o correggere un verso si modifica solo versi.js. */
 var BOOK={title:'Śloka Drill'};
 /* VERSIONE DELL'APP: va aumentata a ogni file caricato sulla repo (il controllo aggiornamenti la confronta con quella online) */
-var APP_VERSION='2.1';
+var APP_VERSION='2.2';
 var DATA=window.DATA||[];
 if(!window.DATA)console.error('versi.js non è stato caricato: nessun verso disponibile.');
 
@@ -250,6 +250,7 @@ function buildGnav(){
   $('#gtabs').innerHTML=TABS.map(function(t){return '<button type="button" class="gt" role="tab" data-act="tab" data-tab="'+t[0]+'" aria-label="'+t[1]+'" aria-selected="false">'+t[2]+'</button>'}).join('');
 }
 function view(name){
+  if(name!=='verse'&&inVerse){inVerse=false;try{history.back()}catch(e){}}
   $('#home').hidden=name!=='home';$('#search').hidden=name!=='search';$('#verseview').hidden=name!=='verse';$('#review').hidden=name!=='review';
   $('#b-home').hidden=name!=='verse';$('#gnav').hidden=name==='verse';
   document.body.classList.toggle('hasnav',name==='verse');document.body.classList.toggle('hl',name!=='verse');
@@ -697,7 +698,7 @@ function wrCheck(){
     else if(wr.hinted)why='Non va nel contatore: hai usato l’Aiuto. Riprova senza Aiuto per farlo contare.';
   }
   $('#wr-fb').innerHTML=(all?'<p class="good" style="margin:12px 0 0">Tutto giusto.</p>'+(why?'<p class="hint" style="margin-top:6px">'+esc(why)+'</p>':''):'<p style="margin:12px 0 0"><b>'+good+' su '+items.length+'</b> giuste.</p>')+html+(all?'':LEGEND);
-  try{$('#wr-fb').scrollIntoView({block:'nearest',behavior:'smooth'})}catch(e){}
+  try{$('#wr-fb').scrollIntoView({block:'nearest',behavior:rm()?'auto':'smooth'})}catch(e){}
 }
 /* Scrivi: «Mostra il testo» scrive il testo corretto dentro le caselle (e lo toglie); «Riprova» le svuota e si riscrive lo stesso testo */
 var BULB='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"></path></svg>';
@@ -787,7 +788,7 @@ function sdCheck(){
   if(x.note)html+='<p class="hint" style="margin-top:8px">'+esc(x.note)+'</p>';
   $('#sd-fb').innerHTML=html+(r.ok?'':LEGEND);
   var sg=$('#sd-go');if(sg){sg.dataset.act='sd-next';sg.textContent='Prossima'}
-  try{$('#sd-fb').scrollIntoView({block:'nearest',behavior:'smooth'})}catch(e){}
+  try{$('#sd-fb').scrollIntoView({block:'nearest',behavior:rm()?'auto':'smooth'})}catch(e){}
 }
 
 /* ---------- PAROLE ---------- */
@@ -921,7 +922,7 @@ document.addEventListener('keydown',function(e){
   }
 });
 document.addEventListener('focusin',function(e){
-  if(e.target.matches&&e.target.matches('input.fld'))setTimeout(function(){try{e.target.scrollIntoView({block:'center',behavior:'smooth'})}catch(x){}},320);
+  if(e.target.matches&&e.target.matches('input.fld'))setTimeout(function(){try{e.target.scrollIntoView({block:'center',behavior:rm()?'auto':'smooth'})}catch(x){}},320);
 });
 
 /* ---------- tastiera dei diacritici e gesti ---------- */
@@ -935,14 +936,132 @@ function insertChar(ch){
   el.dispatchEvent(new Event('input',{bubbles:true}));
 }
 document.addEventListener('animationend',function(e){if(e.target.parentNode&&e.target.parentNode.classList&&e.animationName==='rise')e.target.parentNode.classList.remove('enter')});
+/* ---------- movimento ridotto e cronologia (tasto Indietro del telefono) ---------- */
+var RMQ=null;try{RMQ=window.matchMedia('(prefers-reduced-motion: reduce)')}catch(e){}
+function rm(){return !!(RMQ&&RMQ.matches)}
+/* aprendo un verso si aggiunge una voce alla cronologia: il tasto Indietro del telefono (o il gesto di sistema) torna alla lista invece di uscire dall'app */
+var inVerse=false;
+function histEnter(){if(inVerse)return;try{history.pushState({sd:1},'');inVerse=true}catch(e){}}
+function backNav(){
+  if(inVerse){
+    try{history.back();setTimeout(function(){if(inVerse&&cur>=0){inVerse=false;goBack()}},500);return}catch(e){inVerse=false}
+  }
+  goBack();
+}
+window.addEventListener('popstate',function(){if(inVerse){inVerse=false;if(cur>=0)goBack()}});
+
+/* ---------- gesto sul riquadro del verso: segue il dito, poi si assesta con una molla ---------- */
+/* st: 0 fermo, 1 dito appoggiato (aspetto di capire la direzione), 2 trascinamento. off: spostamento attuale in px. */
+var SW={st:0,el:null,off:0,base:0,x:0,y:0,id:null,h:[],raf:0,moved:false,noClick:0};
+/* dove si fermerebbe il riquadro se continuasse a rallentare con la velocità del rilascio (formula del WWDC "Designing Fluid Interfaces", d=.99) */
+function swProj(v){return (v/1000)*.99/(1-.99)}
+/* oltre il bordo (prima o ultima scheda) il riquadro segue sempre meno il dito */
+function swBand(over,dim){var k=.55;return (over*dim*k)/(dim+k*Math.abs(over))}
+function swPaint(el,off){
+  if(!off){el.style.transform='';el.style.opacity='';return}
+  var w=el.offsetWidth||320,a=Math.min(1,Math.abs(off)/(w*.85));
+  el.style.transform='translate3d('+off+'px,0,0)';el.style.opacity=String(1-a*a);/* più si allontana, più sfuma: il cambio di scheda avviene quando è quasi invisibile */
+}
+function swStop(){if(SW.raf){cancelAnimationFrame(SW.raf);SW.raf=0}}
+/* molla criticamente smorzata (nessun rimbalzo). Parte dalla posizione e dalla velocità attuali, quindi si può afferrare e invertire in qualunque momento. resp = secondi per assestarsi, grosso modo. */
+function swSpring(el,from,to,v0,resp,until,done){
+  swStop();
+  if(rm()){SW.off=to;swPaint(el,to);if(done)done();return}
+  var w=2*Math.PI/resp,A=from-to,B=v0+w*A,t0=performance.now();
+  function f(now){
+    var t=(now-t0)/1000,ex=Math.exp(-w*t),d=(A+B*t)*ex,vel=(B-w*(A+B*t))*ex;
+    SW.off=to+d;swPaint(el,SW.off);
+    var early=until&&until(SW.off),settled=Math.abs(d)<.4&&Math.abs(vel)<8;
+    if(early||settled){SW.raf=0;if(!early){SW.off=to;swPaint(el,to)}if(done)done();return}
+    SW.raf=requestAnimationFrame(f);
+  }
+  SW.raf=requestAnimationFrame(f);
+}
+function swEl(){return $('#p-verso .vcard')}
+function swAllowed(dir){var MD=modesOf(DATA[cur]),c=MD.indexOf(prefs.mode);return dir<0?c<MD.length-1:c>0}
+/* cambia scheda (dir -1: la successiva, +1: la precedente) e fa entrare il nuovo riquadro dal lato opposto */
+function swFlip(dir){
+  var MD=modesOf(DATA[cur]),c=MD.indexOf(prefs.mode),n=dir<0?c+1:c-1;
+  if(n<0||n>=MD.length){var o=swEl();if(o)swPaint(o,0);SW.off=0;return}
+  prefs.mode=MD[n];sel=null;renderVerso();
+  var nel=swEl();if(!nel)return;
+  SW.el=nel;
+  if(rm()){/* movimento ridotto: solo una dissolvenza breve */
+    SW.off=0;nel.style.transition='opacity .18s linear';nel.style.opacity='0';void nel.offsetWidth;nel.style.opacity='';
+    setTimeout(function(){nel.style.transition=''},240);return;
+  }
+  var w=nel.offsetWidth||320,start=-dir*w*.45;
+  SW.off=start;swPaint(nel,start);
+  swSpring(nel,start,0,0,.34,null,function(){swPaint(nel,0)});
+}
+function swEnd(e,cancel){
+  if(!SW.st||e.pointerId!==SW.id)return;
+  var el=SW.el,was=SW.st;SW.st=0;SW.id=null;
+  try{el.releasePointerCapture(e.pointerId)}catch(x){}
+  if(was!==2){SW.h=[];return}
+  el.classList.remove('sw-drag');
+  var h=SW.h,v=0;SW.h=[];
+  if(!cancel&&h.length>1){/* velocità del dito negli ultimi ~100 ms; se il dito si è fermato prima di staccarsi, è 0 */
+    var T=e.timeStamp,b=h[h.length-1],a=b;
+    if(T-b[0]<=60){
+      for(var i=h.length-1;i>=0;i--){if(T-h[i][0]<=100)a=h[i];else break}
+      var dt=b[0]-a[0];if(dt>8)v=(b[1]-a[1])/dt*1000;
+    }
+  }
+  if(SW.moved)SW.noClick=performance.now();
+  var w=el.offsetWidth||320,off=SW.off,proj=off+swProj(v),dir=proj<0?-1:1;
+  if(!cancel&&Math.abs(proj)>w*.3&&swAllowed(dir)){
+    if(rm()){swFlip(dir);return}
+    /* esce con la velocità del dito, poi entra la nuova scheda */
+    swSpring(el,off,dir*w,v,.26,function(o){return Math.abs(o)>=w*.8},function(){swFlip(dir)});
+  }else{
+    swSpring(el,off,0,v,.32,null,function(){swPaint(el,0)});
+  }
+}
+document.addEventListener('pointerdown',function(e){
+  if(!e.isPrimary||(e.pointerType==='mouse'&&e.button!==0))return;
+  var vv=$('#verseview');
+  if(cur<0||main!=='verso'||!vv||vv.hidden||!e.target.closest)return;
+  var el=swEl(),grab=!!SW.raf;/* se il riquadro si sta ancora muovendo, lo si afferra dov'è: anche toccando lo spazio vuoto, perché il riquadro potrebbe essere già quasi fuori schermo */
+  if(!el||!(el.contains(e.target)||(grab&&e.target.closest('#p-verso'))))return;
+  if(e.target.closest('input,textarea,select')||(!grab&&scrollableX(e.target)))return;
+  swStop();
+  SW.el=el;SW.id=e.pointerId;SW.x=e.clientX;SW.y=e.clientY;SW.moved=false;SW.h=[[e.timeStamp,e.clientX]];
+  if(grab){SW.st=2;SW.base=SW.off;el.classList.add('sw-drag');try{el.setPointerCapture(e.pointerId)}catch(x){}}
+  else{SW.st=1;SW.base=0;SW.off=0}
+});
+document.addEventListener('pointermove',function(e){
+  if(!SW.st||e.pointerId!==SW.id)return;
+  var dx=e.clientX-SW.x,dy=e.clientY-SW.y,el=SW.el;
+  if(SW.st===1){
+    if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){SW.st=0;SW.id=null;SW.h=[];return}/* è uno scorrimento verticale: lo gestisce il browser */
+    if(Math.abs(dx)<10||Math.abs(dx)<1.3*Math.abs(dy))return;/* soglia: prima di decidere la direzione non si muove nulla */
+    SW.st=2;SW.x=e.clientX;dx=0;
+    try{el.setPointerCapture(e.pointerId)}catch(x){}
+    el.classList.add('sw-drag');
+  }
+  if(Math.abs(dx)>6)SW.moved=true;
+  var raw=SW.base+dx;
+  SW.off=swAllowed(raw<0?-1:1)?raw:swBand(raw,el.offsetWidth||320);
+  swPaint(el,SW.off);
+  SW.h.push([e.timeStamp,e.clientX]);if(SW.h.length>8)SW.h.shift();
+});
+document.addEventListener('pointerup',function(e){swEnd(e,false)});
+document.addEventListener('pointercancel',function(e){swEnd(e,true)});
+document.addEventListener('selectstart',function(e){if(SW.st===2)e.preventDefault()});
+/* dopo un trascinamento il tocco finale non deve premere il pulsante che c'è sotto */
+document.addEventListener('click',function(e){
+  if(SW.noClick&&performance.now()-SW.noClick<450){e.stopPropagation();e.preventDefault()}
+  SW.noClick=0;
+},true);
 /* scorrendo il dito a destra o a sinistra si cambia scheda.
-   Sul riquadro del verso: Traduzione, Parola per parola, Sandhi, Metrica. Sulla barra in basso: Verso, Studio, Ripasso.
+   Sul riquadro del verso (gestito qui sopra, con la fisica): Traduzione, Parola per parola, Sandhi, Metrica. Sulla barra in basso: Verso, Studio, Ripasso.
    Sulla fila degli esercizi: Memorizza, Scrivi, Parole, Sandhi, Quiz. */
 var swipe=null,MODES=['trad','wbw','gram','metr'];
 document.addEventListener('touchstart',function(e){
   swipe=null;
   if(cur<0||!e.target.closest)return;
-  var zone=e.target.closest('nav')?'nav':(e.target.closest('#subnav')?'sub':(main==='verso'&&e.target.closest('.vcard')?'card':null));
+  var zone=e.target.closest('nav')?'nav':(e.target.closest('#subnav')?'sub':null);
   if(zone){var t=e.touches[0];swipe={x:t.clientX,y:t.clientY,zone:zone}}
 },{passive:true});
 document.addEventListener('touchend',function(e){
@@ -957,11 +1076,6 @@ document.addEventListener('touchend',function(e){
   }else if(zone==='sub'){
     SUBS.forEach(function(m,i){if(m[0]===curSub)c=i});next=step(c,SUBS.length);
     if(next!==c){curSub=SUBS[next][0];show()}
-  }else{
-    var MD=modesOf(DATA[cur]);MD.forEach(function(m,i){if(m===prefs.mode)c=i});next=step(c,MD.length);
-    if(next===c)return;
-    prefs.mode=MD[next];sel=null;renderVerso();
-    var cd=$('#p-verso .vcard');if(cd)cd.classList.add(dx<0?'in-l':'in-r');
   }
 },{passive:true});
 /* scorrendo il dito sulla barra in basso si cambia sezione: Cerca, Versi, Ripasso */
@@ -983,6 +1097,7 @@ var back=null;
 function scrollableX(el){for(;el&&el!==document.body;el=el.parentNode){if(el.nodeType===1&&el.scrollWidth>el.clientWidth+2){var o=getComputedStyle(el).overflowX;if(o==='auto'||o==='scroll')return true}}return false}
 document.addEventListener('touchstart',function(e){
   back=null;
+  if(SW.st)return;/* il riquadro è stato afferrato in volo: il gesto è suo, non è un «indietro» */
   var vv=$('#verseview');if(cur<0||!vv||vv.hidden||!e.target.closest||e.touches.length!==1)return;
   if(e.target.closest('nav,#subnav,.vcard,.vb-c,input,textarea,select,button,a,.key,#dock')||scrollableX(e.target))return;
   var t=e.touches[0];back={x:t.clientX,y:t.clientY}
@@ -990,7 +1105,7 @@ document.addEventListener('touchstart',function(e){
 document.addEventListener('touchend',function(e){
   if(!back)return;
   var t=e.changedTouches[0],dx=t.clientX-back.x,dy=t.clientY-back.y;back=null;
-  if(dx>60&&Math.abs(dx)>=2*Math.abs(dy))goBack();
+  if(dx>60&&Math.abs(dx)>=2*Math.abs(dy))backNav();
 },{passive:true});
 /* scorrendo il dito sul titolo del verso (in alto) si passa al verso successivo (verso sinistra) o precedente (verso destra),
    nello stesso ordine alfabetico della home. Alla fine dell'elenco non succede nulla. */
@@ -1042,8 +1157,8 @@ document.addEventListener('click',function(e){
   if(!b)return;
   var act=b.dataset.act;
   switch(act){
-   case 'open':ys[lastTab]=window.pageYOffset||0;openVerse(Number(b.dataset.i));break;
-   case 'home':goBack();break;
+   case 'open':ys[lastTab]=window.pageYOffset||0;openVerse(Number(b.dataset.i));histEnter();break;
+   case 'home':backNav();break;
    case 'review':goReview();break;
    case 'tab':goTab(b.dataset.tab);break;
    case 'sreset':sr.q='';sr.src='';sr.met='';sr.star='';renderSearch();break;
@@ -1068,7 +1183,7 @@ document.addEventListener('click',function(e){
      if(card){
        $('#sd-b-'+b.dataset.s).hidden=false;card.querySelector('.sh').setAttribute('aria-expanded','true');
        card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash');
-       try{card.scrollIntoView({behavior:'smooth',block:'center'})}catch(x){card.scrollIntoView()}
+       try{card.scrollIntoView({behavior:rm()?'auto':'smooth',block:'center'})}catch(x){card.scrollIntoView()}
      }
      break;}
    case 'sd-tog':{var el=$('#'+b.dataset.t);el.hidden=!el.hidden;b.setAttribute('aria-expanded',String(!el.hidden));break;}

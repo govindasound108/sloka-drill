@@ -306,7 +306,7 @@ input.fld.wide{font-size:17px}
 #home>.hh{position:relative;margin-top:-64px;padding:6px 10px 16px}
 .hdev{font:600 36px/1.7 var(--f-dev);padding-top:6px;background:linear-gradient(180deg,var(--ti-a) 18%,var(--ti-b) 58%,var(--ti-a) 96%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
   filter:drop-shadow(0 1px 0 var(--ti-sh)) drop-shadow(0 0 7px var(--ti-glow)) drop-shadow(0 0 18px var(--ti-glow))}
-.hh h1{font:600 21px/1.3 var(--f-serif);letter-spacing:.03em;color:var(--ink);text-shadow:0 1px 0 var(--ti-sh),0 0 10px var(--ti-glow),0 0 20px var(--ti-glow);margin-top:-6px}
+.hh h1{font:600 21px/1.3 var(--f-serif);letter-spacing:.01em;color:var(--ink);text-shadow:0 1px 0 var(--ti-sh),0 0 10px var(--ti-glow),0 0 20px var(--ti-glow);margin-top:-6px}
 #review>header h1{font-size:22px;letter-spacing:0;color:var(--accent);text-shadow:none;margin-top:0}
 .center{display:flex;justify-content:center}
 .contp{min-height:40px;padding:0 18px;font-size:14.5px;display:inline-flex;align-items:center;gap:6px}
@@ -342,7 +342,7 @@ body{background-image:none;padding-block:0 40px}
 .prefs.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible}
 .prefs.four .chip{padding:0 3px;font-size:12px;line-height:1.15;min-height:46px}
 #home>.hh{margin-top:0;padding:4px 10px 14px}
-#home .hh h1,#review .hh h1{color:var(--accent);text-shadow:none;margin:0;font:600 28px/1.2 var(--f-serif);letter-spacing:.01em}
+#home .hh h1,#review .hh h1{color:var(--accent);text-shadow:none;margin:0;font:600 28px/1.2 var(--f-serif);letter-spacing:-.01em}
 .hh .sub{margin-top:4px}
 .vlist{display:flex;flex-direction:column;gap:10px;margin-block:6px 18px}
 .vtile .vi{font-style:italic;font-weight:600;font-size:19px;line-height:1.3;color:var(--ink);white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
@@ -383,7 +383,7 @@ body.hasnav{padding-block-end:84px}
 #p-scrivi .card,#p-memorizza .card{padding:12px}
 #subtabs.five{grid-auto-flow:row;grid-template-columns:1.45fr 1fr 1fr 1fr .85fr}
 .tabs.sub.five .tab{padding:0 2px;font-size:13.5px;min-height:46px}
-#verseview .seg.diff button{min-height:28px!important;font-size:12px;padding:0 2px}
+#verseview .seg.diff button{min-height:44px!important;font-size:12px;padding:0 2px}
 #verseview .seg.diff .dots i{width:4px;height:4px}
 .diffrow{display:flex;gap:8px;align-items:center}.diffrow .seg{flex:1}
 .eyesm{flex:0 0 auto;width:34px;height:34px;border:0;border-radius:50%;background:var(--row);color:var(--accent);display:grid;place-items:center;cursor:pointer;padding:0}
@@ -587,14 +587,14 @@ body.hl .topbar{position:fixed;z-index:8;top:0;left:50%;right:auto;transform:tra
 .abrand{display:none;align-items:center;gap:10px;min-width:0}
 body.hl .abrand{display:flex}
 .bmark{flex:0 0 auto;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,var(--lq-sel-a),var(--lq-sel-b));box-shadow:var(--gl-edge),0 6px 14px -9px rgba(90,50,10,.4);font:italic 600 20px/1 var(--f-serif);color:var(--accent)}
-.bname{font:600 24px/1 var(--f-serif);color:var(--ink);letter-spacing:.005em;white-space:nowrap}
+.bname{font:600 24px/1 var(--f-serif);color:var(--ink);letter-spacing:-.005em;white-space:nowrap}
 .bname i{color:var(--accent);font-weight:500}
 body.hl #b-theme{width:44px;height:44px;color:var(--ink);background:linear-gradient(140deg,var(--lq-a),var(--lq-b) 55%,var(--lq-c));box-shadow:var(--gl-edge),var(--gl-sh)}
 body.hl #b-theme[aria-expanded="true"]{color:var(--accent)}
 body.hl #b-theme svg{width:22px;height:22px}
 /* titoli di sezione */
 body.hl section>.hh,body.hl #home>.hh{text-align:left;padding:18px 4px 14px}
-body.hl #home .hh h1,body.hl #review .hh h1,body.hl #search .hh h1{font:600 30px/1.15 var(--f-serif);color:var(--ink);letter-spacing:0;margin:0}
+body.hl #home .hh h1,body.hl #review .hh h1,body.hl #search .hh h1{font:600 30px/1.15 var(--f-serif);color:var(--ink);letter-spacing:-.012em;margin:0}
 body.hl .hh .sub{margin-top:5px;font-size:13.5px;color:var(--soft)}
 body.hl #search{padding-block:0 10px}
 /* impostazioni */
@@ -647,7 +647,7 @@ body.hl .topbar::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;l
 body.hl .topbar>*{pointer-events:auto}
 body.hl .abrand{grid-column:2;justify-content:center}
 body.hl #b-theme{grid-column:3;justify-self:end}
-.bname{font:600 25px/1 var(--f-serif);letter-spacing:.01em}
+.bname{font:600 25px/1 var(--f-serif);letter-spacing:-.005em}
 .bname i{font-style:italic}
 /* barra in basso: solo simboli, stessa misura di quella del verso (44 px) */
 #gnav{padding:4px;border-radius:999px}
@@ -757,7 +757,7 @@ html,body,*{touch-action:manipulation}
 .upd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .upd-v{font:600 12.5px var(--f-ui);letter-spacing:.04em;color:var(--soft);font-variant-numeric:tabular-nums}
 .upd-btns{display:flex;gap:6px}
-.chip.ic{width:38px;min-width:38px;height:38px;min-height:38px;padding:0;border-radius:50%;display:grid;place-items:center;color:var(--soft)}
+.chip.ic{width:44px;min-width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;display:grid;place-items:center;color:var(--soft)}
 .chip.ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .chip.ic[aria-pressed="true"]{color:var(--accent)}
 .chip.ic.go{background:var(--accent);color:var(--on-accent)}
@@ -766,3 +766,46 @@ html,body,*{touch-action:manipulation}
 .upd-s:empty{display:none}
 .upd-s.ok{color:var(--ok)}
 .upd-s.bad{color:var(--bad)}
+
+/* ===== v2.0: gesti con la fisica e accessibilità ===== */
+/* il riquadro del verso si trascina in orizzontale con il dito: il browser deve lasciarci i movimenti laterali e tenere solo lo scorrimento verticale e lo zoom a due dita */
+#p-verso .vcard{touch-action:pan-y pinch-zoom}
+.vcard.sw-drag{-webkit-user-select:none;user-select:none;cursor:grabbing}
+/* movimento ridotto: niente scivolamenti; restano solo le dissolvenze brevi */
+@media (prefers-reduced-motion:reduce){
+  .vcard.in-l,.vcard.in-r,#verseview>header.in-l,#verseview>header.in-r,body.lite #verseview>header.in-l,body.lite #verseview>header.in-r{animation:none}
+  .choices button.ok,.choices button.bad{animation:none}
+  .sh .chev,.vtile,.gtile,body.lite .choices button{transition:none}
+  .topbar,header,#gnav,nav,#dock,#rail,#p-verso .prefs,#subnav{transition:opacity .2s ease!important}
+}
+/* trasparenza ridotta: superfici piene, senza sfocatura */
+@media (prefers-reduced-transparency:reduce){
+  *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  :root:root:not([data-theme="dark"]){--glass:#FFF8EA;--glass-b:#FFFFFF;--row:#FFF9EE;--pill:#FFF6E4;--navglass:#FFF3DC}
+}
+@media (prefers-reduced-transparency:reduce) and (prefers-color-scheme:dark){
+  :root:root:not([data-theme="light"]){--glass:#1C2154;--glass-b:rgba(255,255,255,.3);--row:#2A3070;--pill:#141842;--navglass:#1E235C}
+}
+@media (prefers-reduced-transparency:reduce){
+  :root:root[data-theme="dark"]{--glass:#1C2154;--glass-b:rgba(255,255,255,.3);--row:#2A3070;--pill:#141842;--navglass:#1E235C}
+}
+/* contrasto alto: testi secondari uguali a quelli principali, bordi definiti sui controlli */
+@media (prefers-contrast:more){
+  :root:root{--soft:var(--ink);--hair:color-mix(in srgb,var(--ink) 60%,transparent)}
+  :is(.chip,.tab,.btn,.seg button,.key,.star,.choices button):not(:focus-visible):not([aria-pressed="true"]):not([aria-selected="true"]){outline:1.5px solid color-mix(in srgb,var(--ink) 70%,transparent);outline-offset:-1.5px}
+}
+
+/* area di tocco: i controlli piccoli accettano il tocco fino a circa 44px, senza cambiare aspetto né posizione (l'area in più è invisibile).
+   Non si applica alle parole del verso (.w): stanno una sopra l'altra senza spazio e le aree si sovrapporrebbero. */
+:where(.star,.chip,.eyesm,.btn,.tab,.gt,.seg button,.key,.scount button,summary){position:relative}
+:where(.star,.chip,.eyesm,.btn,.tab,.gt,.seg button,.key,.scount button,summary)::after{content:"";position:absolute;inset:-3px}
+.chip::after{inset:-3px 0}
+#b-home::after,#b-theme::after,.chip.round::after{inset:-3px}
+.eyesm::after{inset:-5px}
+.btn::after,.seg button::after,.scount button::after{inset:-5px 0}
+.btn.ic::after{inset:-3px}
+.tab::after,.gt::after{inset:-4px 0}
+.key::after{inset:-3px 0}
+summary::after{inset:-8px 0}
+/* la barra delle sezioni scorre in orizzontale e taglierebbe l'area in più: il contenitore cresce di 4px sopra e sotto, compensati dai margini (nessuno spostamento) */
+#tabs{padding-block:4px;margin-block:-4px}
